@@ -1,0 +1,12 @@
+{
+  "name": "smithery",
+  "version": "1.0.0",
+  "description": "Smithery API server",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test src/auth/login.test.js"
+  },
+  "license": "ISC"
+}
